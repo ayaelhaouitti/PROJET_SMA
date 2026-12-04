@@ -1,0 +1,5 @@
+crewai
+python-dotenv
+openai
+faiss-cpu
+numpy

@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Environnements virtuels
+.venv/
+.venv-crewai/
+
+# Python
+__pycache__/
+*.pyc
+
+# Fichiers générés par le projet
+data/stock_courant.json
+data/commandes.json
+index_faiss/
+resultats/
+.crewai/
+
+# Système
+.DS_Store
