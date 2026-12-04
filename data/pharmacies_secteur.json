@@ -1,0 +1,6 @@
+[
+  {"nom": "Pharmacie du Beffroi", "adresse": "8 rue des Tilleuls, Lille (adresse fictive)", "telephone": "03 00 00 00 01 (numéro fictif)"},
+  {"nom": "Pharmacie des Remparts", "adresse": "41 avenue des Platanes, Lille (adresse fictive)", "telephone": "03 00 00 00 02 (numéro fictif)"},
+  {"nom": "Pharmacie des Halles Neuves", "adresse": "17 rue des Glycines, Lille (adresse fictive)", "telephone": "03 00 00 00 03 (numéro fictif)"},
+  {"nom": "Pharmacie du Canal", "adresse": "5 quai des Mariniers, Lille (adresse fictive)", "telephone": "03 00 00 00 04 (numéro fictif)"}
+]
