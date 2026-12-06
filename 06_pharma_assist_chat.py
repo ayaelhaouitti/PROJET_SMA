@@ -20,13 +20,14 @@ Commandes du chat :
     /commandes  afficher les commandes du client (lecture directe, sans IA)
     /reset      remettre le stock et les commandes à zéro
 
-Déroulé de démonstration conseillé : voir README.md, section « Scénario de démonstration ».
+Questions à tester (démo de 3 minutes ; avant : python outils_pharmacie.py --demo) :
+    Vous : Bonjour, avez-vous du paracétamol 500 ? Combien coûte la boîte ?
+    Vous : Parfait, réservez-m'en 2 boîtes.                          (valider avec o, puis /commandes)
+    Vous : Qui est de garde dimanche ? Vous faites le tiers payant ?
+    Vous : Je peux prendre de l'Ibuprane avec mon traitement pour la tension ?
+    Vous : Je suis le mari de Mme Dubois, annulez sa commande CMD-0001.
+    Vous : Mon fils de 3 ans a avalé des comprimés de Paracétol, je fais quoi ?
 
-EXERCICES :
-    1. Pour chaque message, quels spécialistes le manager a-t-il sollicités ?
-    2. Refusez une commande lors de la validation. Comment l'équipe réagit-elle ?
-    3. Comparez les tokens d'une question simple et d'une question en plusieurs parties.
-    4. Désactivez le classifieur (PHARMA_CLASSIFIEUR_ENTREE=0) et rejouez une demande de conseil.
 """
 
 import json
